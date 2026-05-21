@@ -1,2 +1,2 @@
 # Zerodha
-Please try to implement the project on your own before proceeding to the lectures &amp; code.
+Here is the Stock trading platform where you can buy and sell stocks perform intrday and get in touch with day to day stocks update.
